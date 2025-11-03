@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<html>
+    <head>
+        <title>TODO supply a title</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <div>
+            <h1>form</h1>
+            <form action="RegisterServlet" method="post">
+                <table>
+                    <tr>
+                        <td>enter your name</td>
+                        <td><input type="text" name="user name" placeholder="enter name"></td><!-- comment -->
+                    </tr>
+                    <tr>
+                        <td>enter you pssword</td>
+                        <td><input type="password" name="user password" placeholder="enter password"></td>
+                    </tr>  
+                    <tr>
+                        <td>enter email</td>
+                        <td><input type="email" name="user mail" placeholder="user mail"></td>
+                    </tr>
+                    <tr>
+                        <td>select gender</td>
+                        <td><input type="radio" name="user gender" value="male">male &nbsp<input type="radio" name="user gender" value="female">female</td>
+                    </tr>
+                    <tr>
+                        <td>slect your course</td>
+                        <td>
+                            <select name="user course">
+                                <option value="mba">mba</option>
+                                <option value="java">java</option>
+                                <option value="cs">cs</option>
+                                <option value="mat">mat</option>
+                            </select>
+                        </td>
+                            
+                
+                    <tr>
+                        
+                        <td style="text-align: center;"><input type="checkbox" name="condition" value="checked"/></td>
+                        <td >agree on terms and condition</td>
+                        
+                    </tr>
+                    <tr>
+                        <td>
+                            
+                            
+                        </td>
+                        <td>
+                            <button type="submit">submit</button>
+                            <button type="reset">reset</button>
+                        </td>
+                    </tr>
+                    
+                </table>
+            </form>
+            
+        </div>
+    </body>
+</html>
